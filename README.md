@@ -7,8 +7,8 @@
 
 ## Result
 
-![Overview dashboard](PowerBI/Page1_Credit_Overview.png)
-![Why Customers default and who to call first](PowerBI/Page2_Why&Who.png)
+![Overview dashboard](powerbi/screenshots/Page1_Credit_Overview.png)
+![Why Customers default and who to call first](powerbi/screenshots/Page2_Why&Who.png)
 
 I turned four warning signs into a risk score from 0 to 8 and sorted customers into High, Medium and Low risk. **The High group is 12% of customers but holds 36% of all defaulters.**
 
