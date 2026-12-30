@@ -30,7 +30,7 @@ I turned four warning signs into a risk score from 0 to 8 and sorted customers i
 ## Recommendations
 For the collections team:
 
-1. **Call High-risk customers first.** The 3,547 customers in the High band (12% of all customers) default 67% of the time and hold 36% of all defaulters. Offer a repayment plan and do not raise their credit limits.
+1. 1. **Call High-risk customers first.** The 3,547 customers in the High band (12% of all customers) default 67% of the time and hold 36% of all defaulters. They owe about NT$236 million in latest bills. Offer a repayment plan and do not raise their credit limits.
 2. **Watch customers who slip after paying on time.** 3,925 customers were on time in months 4 to 6 but late in the latest month. They defaulted 40% of the time, against 22% overall. A reminder at the first late payment may stop them reaching two months late, where the default rate is 69%.
 3. **Send reminders to Medium-risk customers.** The 5,349 customers in this band default 30% of the time. An SMS or email and a monthly review cost little.
 4. **Don't rely on the score alone.** 40% of defaulters are in the Low band, so keep monitoring everyone and review the missed defaulters to find warning signs the score doesn't catch.
