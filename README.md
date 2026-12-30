@@ -84,17 +84,12 @@ The comparison found four mistakes, which I fixed:
 - The scorecard misses some defaulters: 40% of them are in the Low band.
 - It shows patterns, not causes. I haven't used statistical tests.
 
-## How to run
-1. Download `UCI_Credit_Card.csv` from the Kaggle link above and put it in `data/`.
-2. Run the notebook from top to bottom. It creates the clean file and `outputs/customers_scored.csv`.
-3. Load the clean file into MySQL as `clean_credit` and run the files in `sql/`. Open the Power BI file in `powerbi/`.
-
 ## Files
 ```
 README.md
-notebooks/   Python analysis
+notebooks/   Credit_default_analysis
 sql/         MySQL queries
 powerbi/     dashboard and screenshots
-outputs/     scored customer file used by Power BI
+outputs/     Customers_scored
 ```
 
