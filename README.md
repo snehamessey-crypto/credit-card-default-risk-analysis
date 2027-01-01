@@ -2,13 +2,20 @@
 
 > **Questions:** Which credit card customers are most likely to miss their next payment, and who should the collections team call first?
 
-**Tools:** MySQL · Python(Pandas) · Power BI
+**Tools:** MySQL · Python(Pandas) · Power BI · Tableau
 **Data:** [Default of Credit Card Clients](https://www.kaggle.com/datasets/uciml/default-of-credit-card-clients-dataset) (Kaggle): 30,000 customers, 6 months of payment history, and whether each one defaulted the next month.
 
 ## Result
 
 ![Overview dashboard](powerbi/screenshots/Page1_Credit_Overview.png)
 ![Why Customers default and who to call first](powerbi/screenshots/Page2_Why&Who.png)
+
+## Tableau dashboard
+A one-page Tableau view of the same results: default rate by risk band, risk score and months late.
+
+[View on Tableau Public](https://public.tableau.com/views/CreditCardRiskAnalysis_17987288269390/CreditRiskDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+![Tableau dashboard](tableau/screenshots/tableau_dashboard.png)
 
 I turned four warning signs into a risk score from 0 to 8 and sorted customers into High, Medium and Low risk. **The High group is 12% of customers but holds 36% of all defaulters.**
 
@@ -90,6 +97,7 @@ README.md
 notebooks/   Credit_default_analysis
 sql/         MySQL queries
 powerbi/     dashboard and screenshots
+tableau/     screenshot
 outputs/     Customers_scored
 ```
 
